@@ -1,0 +1,14 @@
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\bin\Debug\net10.0\Lab4.exe
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\bin\Debug\net10.0\Lab4.deps.json
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\bin\Debug\net10.0\Lab4.runtimeconfig.json
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\bin\Debug\net10.0\Lab4.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\bin\Debug\net10.0\Lab4.pdb
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\Lab4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\Lab4.AssemblyInfoInputs.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\Lab4.AssemblyInfo.cs
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\Lab4.csproj.CoreCompileInputs.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\Lab4.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\refint\Lab4.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\Lab4.pdb
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\Lab4.genruntimeconfig.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab4\Lab4\obj\Debug\net10.0\ref\Lab4.dll
