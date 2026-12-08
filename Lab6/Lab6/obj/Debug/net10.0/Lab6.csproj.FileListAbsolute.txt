@@ -1,0 +1,14 @@
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\bin\Debug\net10.0\Lab6.exe
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\bin\Debug\net10.0\Lab6.deps.json
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\bin\Debug\net10.0\Lab6.runtimeconfig.json
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\bin\Debug\net10.0\Lab6.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\bin\Debug\net10.0\Lab6.pdb
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\Lab6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\Lab6.AssemblyInfoInputs.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\Lab6.AssemblyInfo.cs
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\Lab6.csproj.CoreCompileInputs.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\Lab6.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\refint\Lab6.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\Lab6.pdb
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\Lab6.genruntimeconfig.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab6\Lab6\obj\Debug\net10.0\ref\Lab6.dll
