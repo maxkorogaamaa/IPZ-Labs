@@ -1,0 +1,14 @@
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\bin\Debug\net10.0\Lab5_2.exe
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\bin\Debug\net10.0\Lab5_2.deps.json
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\bin\Debug\net10.0\Lab5_2.runtimeconfig.json
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\bin\Debug\net10.0\Lab5_2.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\bin\Debug\net10.0\Lab5_2.pdb
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\Lab5_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\Lab5_2.AssemblyInfoInputs.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\Lab5_2.AssemblyInfo.cs
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\Lab5_2.csproj.CoreCompileInputs.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\Lab5_2.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\refint\Lab5_2.dll
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\Lab5_2.pdb
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\Lab5_2.genruntimeconfig.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab5_2\Lab5_2\obj\Debug\net10.0\ref\Lab5_2.dll
