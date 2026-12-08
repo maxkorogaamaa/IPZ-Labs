@@ -1,0 +1,4 @@
+C:\Users\AMDFAN\Downloads\IPZ\Lab10\Lab10\obj\Debug\net10.0\Lab10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AMDFAN\Downloads\IPZ\Lab10\Lab10\obj\Debug\net10.0\Lab10.AssemblyInfoInputs.cache
+C:\Users\AMDFAN\Downloads\IPZ\Lab10\Lab10\obj\Debug\net10.0\Lab10.AssemblyInfo.cs
+C:\Users\AMDFAN\Downloads\IPZ\Lab10\Lab10\obj\Debug\net10.0\Lab10.csproj.CoreCompileInputs.cache
